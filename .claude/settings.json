@@ -5,9 +5,16 @@
         "source": "github",
         "repo": "thedotmack/claude-mem"
       }
+    },
+    "contentskills": {
+      "source": {
+        "source": "github",
+        "repo": "blotato/contentskills"
+      }
     }
   },
   "enabledPlugins": {
-    "claude-mem@thedotmack": true
+    "claude-mem@thedotmack": true,
+    "contentskills@contentskills": true
   }
 }
