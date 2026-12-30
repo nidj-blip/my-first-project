@@ -1,4 +1,9 @@
 {
+  "enabledPlugins": {
+    "claude-mem@thedotmack": true,
+    "contentskills@contentskills": true,
+    "claude-code-setup@claude-plugins-official": true
+  },
   "extraKnownMarketplaces": {
     "thedotmack": {
       "source": {
@@ -12,9 +17,5 @@
         "repo": "blotato/contentskills"
       }
     }
-  },
-  "enabledPlugins": {
-    "claude-mem@thedotmack": true,
-    "contentskills@contentskills": true
   }
 }
